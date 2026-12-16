@@ -233,6 +233,27 @@
       "images": []
     },
     {
+      "id": "halloween-static",
+      "title": "Halloween Static - Retro Light Strings",
+      "song": "Halloween Static",
+      "artist": "No music (30-second loop)",
+      "description": "Old-fashioned light strings in Halloween colours on every prop, for the hours between shows.",
+      "tags": [
+        "Halloween",
+        "static",
+        "ambient",
+        "retro",
+        "light strings",
+        "loop",
+        "shaders"
+      ],
+      "updated": "2026-12-16T22:49:06Z",
+      "sizeBytes": 15193,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/halloween-static/halloween-static.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/halloween-static/halloween-static-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "rachel-rainbow",
       "title": "I Love a Rainbow - Ms. Rachel",
       "song": "I Love a Rainbow",
