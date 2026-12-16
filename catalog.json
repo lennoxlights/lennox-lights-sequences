@@ -1,6 +1,33 @@
 {
   "sequences": [
     {
+      "id": "buble-christmas",
+      "title": "Christmas (Baby Please Come Home) - Michael Buble",
+      "song": "Christmas (Baby Please Come Home)",
+      "artist": "Michael Buble",
+      "description": "The house is waiting. A gold bell swings on the wreath, the yard parties through the verses, drops to still candlelight when the drums stop, and throws everything it has at the outro: peppermint spinners, a three-colour marquee, chasing arches and WELCOME HOME on the matrix.",
+      "tags": [
+        "Christmas Baby Please Come Home",
+        "Michael Buble",
+        "Christmas",
+        "upbeat",
+        "red gold white",
+        "bell",
+        "peppermint",
+        "singing faces",
+        "matrix",
+        "arches"
+      ],
+      "updated": "2026-12-16T22:14:36Z",
+      "sizeBytes": 230649,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/buble-christmas/buble-christmas.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/buble-christmas/buble-christmas-mapping-guide.md",
+      "images": [
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/buble-christmas/buble-christmas-1.png",
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/buble-christmas/buble-christmas-2.png"
+      ]
+    },
+    {
       "id": "grinch-meanone",
       "title": "You're a Mean One, Mr. Grinch - Jim Carrey",
       "song": "You're a Mean One, Mr. Grinch",
