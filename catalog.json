@@ -28,6 +28,27 @@
       ]
     },
     {
+      "id": "calm-glow",
+      "title": "Calm - Christmas Glow",
+      "song": "Calm - Christmas Glow",
+      "artist": "No music (silent loop)",
+      "description": "A still, traditional Christmas yard for before and after the show: warm white roofline, garland windows, icy snowflakes.",
+      "tags": [
+        "calm",
+        "ambient",
+        "background",
+        "Christmas",
+        "warm white",
+        "loop",
+        "before the show"
+      ],
+      "updated": "2026-12-16T22:48:21Z",
+      "sizeBytes": 25595,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/calm-glow/calm-glow.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/calm-glow/calm-glow-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "calm-c9",
       "title": "Calm - Classic C9",
       "song": "Calm - Classic C9",
