@@ -713,6 +713,28 @@
       "images": []
     },
     {
+      "id": "skit-towel",
+      "title": "The Towel Scene (Halloween Skit)",
+      "song": "The Towel Scene",
+      "artist": "Halloween skit",
+      "description": "Two pumpkins, a mummy and a cat act out a comedy scene on four talking faces.",
+      "tags": [
+        "Halloween",
+        "skit",
+        "comedy",
+        "pumpkin",
+        "mummy",
+        "cat",
+        "talking faces",
+        "lip sync"
+      ],
+      "updated": "2026-12-16T22:50:34Z",
+      "sizeBytes": 8998,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-towel/skit-towel.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-towel/skit-towel-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "bo-internet",
       "title": "Welcome to the Internet - Bo Burnham",
       "song": "Welcome to the Internet",
