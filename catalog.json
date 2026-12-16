@@ -319,6 +319,28 @@
       "images": []
     },
     {
+      "id": "li-jacksparrow",
+      "title": "Jack Sparrow - The Lonely Island feat. Michael Bolton",
+      "song": "Jack Sparrow",
+      "artist": "The Lonely Island feat. Michael Bolton",
+      "description": "Club vs pirate ship: a neon party that keeps being hijacked by a rolling blue sea, then a film medley with a Miami finish. Get the song on Amazon Music: https://www.amazon.com/Sparrow-feat-Michael-Bolton-Explicit/dp/B004YRCAL2",
+      "tags": [
+        "Lonely Island",
+        "Michael Bolton",
+        "Jack Sparrow",
+        "pirate",
+        "comedy",
+        "club",
+        "singing faces",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:49:31Z",
+      "sizeBytes": 192964,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/li-jacksparrow/li-jacksparrow.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/li-jacksparrow/li-jacksparrow-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "fkc-drummerboy",
       "title": "Little Drummer Boy - for KING + COUNTRY",
       "song": "Little Drummer Boy",
