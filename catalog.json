@@ -28,6 +28,27 @@
       ]
     },
     {
+      "id": "calm-c9",
+      "title": "Calm - Classic C9",
+      "song": "Calm - Classic C9",
+      "artist": "No music (silent loop)",
+      "description": "The whole yard strung with old-fashioned C9 bulbs, as a calm loop for before and after the show.",
+      "tags": [
+        "calm",
+        "ambient",
+        "background",
+        "C9",
+        "retro",
+        "classic",
+        "loop"
+      ],
+      "updated": "2026-12-16T22:48:16Z",
+      "sizeBytes": 35299,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/calm-c9/calm-c9.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/calm-c9/calm-c9-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "buble-christmas",
       "title": "Christmas (Baby Please Come Home) - Michael Buble",
       "song": "Christmas (Baby Please Come Home)",
