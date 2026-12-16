@@ -28,6 +28,27 @@
       ]
     },
     {
+      "id": "skit-boogers",
+      "title": "Boogers (Halloween Skit)",
+      "song": "Boogers",
+      "artist": "Halloween skit",
+      "description": "A skeleton and a pumpkin have a short, silly chat. Lip-sync tracks for both.",
+      "tags": [
+        "Halloween",
+        "skit",
+        "comedy",
+        "skeleton",
+        "pumpkin",
+        "talking faces",
+        "lip sync"
+      ],
+      "updated": "2026-12-16T22:50:13Z",
+      "sizeBytes": 5527,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-boogers/skit-boogers.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-boogers/skit-boogers-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "calm-glow",
       "title": "Calm - Christmas Glow",
       "song": "Calm - Christmas Glow",
