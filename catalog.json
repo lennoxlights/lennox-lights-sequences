@@ -127,6 +127,26 @@
       "images": []
     },
     {
+      "id": "rachel-rainbow",
+      "title": "I Love a Rainbow - Ms. Rachel",
+      "song": "I Love a Rainbow",
+      "artist": "Ms. Rachel",
+      "description": "One for the little kids: the colours build across the yard one at a time, then a big rainbow arc stretches over the whole house. Get the song on Amazon Music: https://www.amazon.com/Childrens-Song-Ms-Rachel/dp/B0HG1KLT2V",
+      "tags": [
+        "Ms Rachel",
+        "rainbow",
+        "kids",
+        "toddler",
+        "shaders",
+        "whole house"
+      ],
+      "updated": "2026-12-16T22:47:51Z",
+      "sizeBytes": 20404,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/rachel-rainbow/rachel-rainbow.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/rachel-rainbow/rachel-rainbow-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "fkc-drummerboy",
       "title": "Little Drummer Boy - for KING + COUNTRY",
       "song": "Little Drummer Boy",
