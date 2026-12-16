@@ -130,6 +130,33 @@
       ]
     },
     {
+      "id": "ptx-marydidyouknow",
+      "title": "Mary Did You Know - Pentatonix",
+      "song": "Mary Did You Know",
+      "artist": "Pentatonix",
+      "description": "One light grows. A dark yard and a single warm cross, four singing faces as the four singers, and every drop spreading the light further - until the final drop sets the whole house blazing white-gold.",
+      "tags": [
+        "Mary Did You Know",
+        "Pentatonix",
+        "Christmas",
+        "Christian",
+        "a cappella",
+        "singing faces",
+        "cross",
+        "wreath",
+        "arches",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:15:13Z",
+      "sizeBytes": 133622,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/ptx-marydidyouknow/ptx-marydidyouknow.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/ptx-marydidyouknow/ptx-marydidyouknow-mapping-guide.md",
+      "images": [
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/ptx-marydidyouknow/ptx-marydidyouknow-1.png",
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/ptx-marydidyouknow/ptx-marydidyouknow-2.png"
+      ]
+    },
+    {
       "id": "nkc-christmassong",
       "title": "The Christmas Song - Nat King Cole",
       "song": "The Christmas Song (Merry Christmas To You)",
