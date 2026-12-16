@@ -487,6 +487,28 @@
       "images": []
     },
     {
+      "id": "remix01",
+      "title": "Remix01 - Neon Dance Party",
+      "song": "Remix01 (Neon Dance Party)",
+      "artist": "LennoxLights mashup",
+      "description": "Contains strobe. A 77-second neon dance party: white motion on the kicks, snares and hi-hats, painted magenta, cyan, purple and lime by one moving colour row.",
+      "tags": [
+        "dance",
+        "party",
+        "neon",
+        "EDM",
+        "remix",
+        "strobe",
+        "shaders",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:50:08Z",
+      "sizeBytes": 289912,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/remix01/remix01.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/remix01/remix01-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "starwars-carol",
       "title": "Star Wars - Imperial March x Carol of the Bells",
       "song": "Imperial March x Carol of the Bells",
