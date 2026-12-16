@@ -445,6 +445,25 @@
       ]
     },
     {
+      "id": "pink-static",
+      "title": "Pink (Whole-House Look)",
+      "song": "Pink",
+      "artist": "No music (30-second loop)",
+      "description": "The whole house in pink. One simple effect on one all-props row, as a 30-second loop.",
+      "tags": [
+        "pink",
+        "static",
+        "whole house",
+        "loop",
+        "simple"
+      ],
+      "updated": "2026-12-16T22:49:52Z",
+      "sizeBytes": 13201,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/pink-static/pink-static.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/pink-static/pink-static-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "starwars-carol",
       "title": "Star Wars - Imperial March x Carol of the Bells",
       "song": "Imperial March x Carol of the Bells",
