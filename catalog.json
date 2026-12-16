@@ -327,6 +327,28 @@
       "images": []
     },
     {
+      "id": "bo-internet",
+      "title": "Welcome to the Internet - Bo Burnham",
+      "song": "Welcome to the Internet",
+      "artist": "Bo Burnham",
+      "description": "The internet takes over the house: pop-ups on every prop, a loading spinner on the wreath, a dial-up green bridge, and a frenzy that ends in a dead stop. Get the song on Amazon Music: https://music.amazon.com/tracks/B09BK3PD4P",
+      "tags": [
+        "Bo Burnham",
+        "comedy",
+        "internet",
+        "rainbow",
+        "glitch",
+        "singing faces",
+        "matrix",
+        "Inside"
+      ],
+      "updated": "2026-12-16T22:48:06Z",
+      "sizeBytes": 352269,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/bo-internet/bo-internet.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/bo-internet/bo-internet-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "gotta-getup",
       "title": "You Gotta Get Up - Rich Mullins",
       "song": "You Gotta Get Up",
