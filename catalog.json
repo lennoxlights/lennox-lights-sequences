@@ -425,6 +425,30 @@
       "images": []
     },
     {
+      "id": "webby-leftlane",
+      "title": "Left Lane - Chris Webby",
+      "song": "Left Lane",
+      "artist": "Chris Webby",
+      "description": "A neon highway at night: rushing lane lines, cars passing on every title line, a traffic stop in both breaks and a nitro finish. Get the song on Amazon Music: https://music.amazon.com/albums/B0BK4HXD78",
+      "tags": [
+        "Chris Webby",
+        "Left Lane",
+        "rap",
+        "hip hop",
+        "neon",
+        "highway",
+        "cars",
+        "shaders",
+        "singing faces",
+        "speedometer"
+      ],
+      "updated": "2026-12-16T22:51:01Z",
+      "sizeBytes": 624891,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/webby-leftlane/webby-leftlane.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/webby-leftlane/webby-leftlane-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "fkc-drummerboy",
       "title": "Little Drummer Boy - for KING + COUNTRY",
       "song": "Little Drummer Boy",
