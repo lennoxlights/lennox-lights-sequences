@@ -55,6 +55,27 @@
       ]
     },
     {
+      "id": "bluey-lights",
+      "title": "Crazy Christmas Lights - Bluey",
+      "song": "Crazy Christmas Lights",
+      "artist": "Bluey",
+      "description": "Contains strobe. Old-style multicolour Christmas light strings cover the whole house and go wilder and wilder with the scene.",
+      "tags": [
+        "Bluey",
+        "kids",
+        "funny",
+        "Christmas lights",
+        "retro",
+        "shaders",
+        "strobe"
+      ],
+      "updated": "2026-12-16T22:48:00Z",
+      "sizeBytes": 16344,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/bluey-lights/bluey-lights.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/bluey-lights/bluey-lights-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "fkc-doyouhear",
       "title": "Do You Hear What I Hear - for KING + COUNTRY",
       "song": "Do You Hear What I Hear",
