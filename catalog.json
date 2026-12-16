@@ -185,6 +185,28 @@
       "images": []
     },
     {
+      "id": "li-finestgirl",
+      "title": "Finest Girl (Bin Laden Song) - The Lonely Island",
+      "song": "Finest Girl (Bin Laden Song)",
+      "artist": "The Lonely Island",
+      "description": "Slow jam vs night raid: candlelight and hearts that keep flipping to night-vision green, with red, white and blue hooks. Explicit lyrics. Get the song on Amazon Music: https://music.amazon.com/tracks/B01G98MPB8",
+      "tags": [
+        "Lonely Island",
+        "comedy",
+        "parody",
+        "patriotic",
+        "night vision",
+        "explicit",
+        "singing faces",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:49:26Z",
+      "sizeBytes": 213427,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/li-finestgirl/li-finestgirl.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/li-finestgirl/li-finestgirl-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "getlow-xmas",
       "title": "Get Low - Christmas Edition",
       "song": "Get Low (Christmas Edition)",
