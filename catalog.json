@@ -157,6 +157,33 @@
       ]
     },
     {
+      "id": "warren-ordinary",
+      "title": "Ordinary - Alex Warren (Christmas)",
+      "song": "Ordinary",
+      "artist": "Alex Warren",
+      "description": "Christmas magic arrives. An ordinary warm-white house is turned into Christmas one stomp at a time, until the whole yard is a red, green and gold celebration with spinning peppermints, candy stripes and MERRY CHRISTMAS on the matrix.",
+      "tags": [
+        "Ordinary",
+        "Alex Warren",
+        "Christmas",
+        "upbeat",
+        "red green white",
+        "peppermint",
+        "wreath",
+        "singing faces",
+        "matrix",
+        "arches"
+      ],
+      "updated": "2026-12-16T22:15:29Z",
+      "sizeBytes": 167856,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/warren-ordinary/warren-ordinary.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/warren-ordinary/warren-ordinary-mapping-guide.md",
+      "images": [
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/warren-ordinary/warren-ordinary-1.png",
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/warren-ordinary/warren-ordinary-2.png"
+      ]
+    },
+    {
       "id": "starwars-carol",
       "title": "Star Wars - Imperial March x Carol of the Bells",
       "song": "Imperial March x Carol of the Bells",
