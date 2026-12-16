@@ -404,6 +404,28 @@
       ]
     },
     {
+      "id": "hg-survive",
+      "title": "Survive (Arena Mix) - Depeche Mode",
+      "song": "Survive (Arena Mix)",
+      "artist": "Depeche Mode",
+      "description": "An arena that turns from a golden meadow into a wall of fire, with a gold flare on every title word and one light surviving at the end. Get the song on Amazon Music: https://music.amazon.com/albums/B0HKP4YWW8",
+      "tags": [
+        "Hunger Games",
+        "Depeche Mode",
+        "Survive",
+        "fire",
+        "epic",
+        "shaders",
+        "gold",
+        "singing faces"
+      ],
+      "updated": "2026-12-16T22:49:16Z",
+      "sizeBytes": 145257,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/hg-survive/hg-survive.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/hg-survive/hg-survive-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "snc-12days",
       "title": "The 12 Days of Christmas - Straight No Chaser",
       "song": "The 12 Days of Christmas",
