@@ -52,6 +52,30 @@
       "images": []
     },
     {
+      "id": "getlow-xmas",
+      "title": "Get Low - Christmas Edition",
+      "song": "Get Low (Christmas Edition)",
+      "artist": "Lil Jon (crooner remix)",
+      "description": "Explicit lyrics: the song keeps the original's words. Classy, then club. A club anthem sung like a classy Christmas crooner - so the verses look like an elegant gold Christmas card, and every hook drops the yard into a Christmas nightclub with DJ Santa and a mirror ball. The hook is acted out literally: the window frames, then the wall.",
+      "tags": [
+        "Get Low",
+        "Christmas remix",
+        "funny",
+        "club",
+        "party",
+        "disco ball",
+        "mirror ball",
+        "crooner",
+        "singing faces",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:14:52Z",
+      "sizeBytes": 74783,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/getlow-xmas/getlow-xmas.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/getlow-xmas/getlow-xmas-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "fkc-drummerboy",
       "title": "Little Drummer Boy - for KING + COUNTRY",
       "song": "Little Drummer Boy",
