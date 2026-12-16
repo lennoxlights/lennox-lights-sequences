@@ -735,6 +735,26 @@
       "images": []
     },
     {
+      "id": "skit-name",
+      "title": "What's Your Name (Halloween Skit)",
+      "song": "What's Your Name",
+      "artist": "Halloween skit",
+      "description": "Three characters with a high, a middle and a low voice introduce themselves on three talking faces.",
+      "tags": [
+        "Halloween",
+        "skit",
+        "comedy",
+        "talking faces",
+        "lip sync",
+        "short"
+      ],
+      "updated": "2026-12-16T22:50:29Z",
+      "sizeBytes": 4225,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-name/skit-name.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-name/skit-name-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "gotta-getup",
       "title": "You Gotta Get Up - Rich Mullins",
       "song": "You Gotta Get Up",
