@@ -395,6 +395,29 @@
       ]
     },
     {
+      "id": "mn-vikings",
+      "title": "Minnesota Vikings Hype Song",
+      "song": "Minnesota Vikings Song",
+      "artist": "Fan hype song",
+      "description": "One minute of purple and gold: a longship, a growing war-drum clap, gold lightning and victory rays.",
+      "tags": [
+        "Minnesota Vikings",
+        "football",
+        "NFL",
+        "hype",
+        "purple and gold",
+        "Viking",
+        "shaders",
+        "lightning",
+        "singing faces"
+      ],
+      "updated": "2026-12-16T22:49:42Z",
+      "sizeBytes": 213648,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/mn-vikings/mn-vikings.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/mn-vikings/mn-vikings-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "warren-ordinary",
       "title": "Ordinary - Alex Warren (Christmas)",
       "song": "Ordinary",
