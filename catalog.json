@@ -130,6 +130,30 @@
       ]
     },
     {
+      "id": "nkc-christmassong",
+      "title": "The Christmas Song - Nat King Cole",
+      "song": "The Christmas Song (Merry Christmas To You)",
+      "artist": "Nat King Cole",
+      "description": "The fireside. The house is a room lit by a fire - gold, ember and warm white, always gently flickering, never flashing. Each cosy picture in the song gets one small touch (flames up the arches, a cold blue frost, a sleigh light crossing the yard), and a candle on the wreath lights with each one until every candle burns for the wish.",
+      "tags": [
+        "The Christmas Song",
+        "Merry Christmas To You",
+        "Nat King Cole",
+        "Christmas",
+        "classic",
+        "fireplace",
+        "candles",
+        "wreath",
+        "calm",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:15:08Z",
+      "sizeBytes": 167667,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/nkc-christmassong/nkc-christmassong.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/nkc-christmassong/nkc-christmassong-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "gotta-getup",
       "title": "You Gotta Get Up - Rich Mullins",
       "song": "You Gotta Get Up",
