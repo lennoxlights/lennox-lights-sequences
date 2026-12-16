@@ -404,6 +404,28 @@
       ]
     },
     {
+      "id": "kp-substitute",
+      "title": "Substitute Teacher - Key & Peele",
+      "song": "Substitute Teacher",
+      "artist": "Key & Peele",
+      "description": "The classic skit acted out by four talking faces: a chalkboard on the matrix, a searchlight at every name call and a red blast at every outburst.",
+      "tags": [
+        "Key and Peele",
+        "Substitute Teacher",
+        "comedy",
+        "skit",
+        "talking faces",
+        "matrix",
+        "chalkboard",
+        "shaders"
+      ],
+      "updated": "2026-12-16T22:49:21Z",
+      "sizeBytes": 163640,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/kp-substitute/kp-substitute.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/kp-substitute/kp-substitute-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "hg-survive",
       "title": "Survive (Arena Mix) - Depeche Mode",
       "song": "Survive (Arena Mix)",
