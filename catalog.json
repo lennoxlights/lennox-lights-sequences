@@ -157,6 +157,32 @@
       ]
     },
     {
+      "id": "starwars-carol",
+      "title": "Star Wars - Imperial March x Carol of the Bells",
+      "song": "Imperial March x Carol of the Bells",
+      "artist": "Star Wars Christmas remix",
+      "description": "The dark side vs the light, fought over Christmas - and the light wins. Lightsaber candy canes, a mega-saber pole, a Death Star wreath, Carol bells ringing across the arches and the wreath, and huge whole-yard moments on every drop.",
+      "tags": [
+        "Star Wars",
+        "Imperial March",
+        "Carol of the Bells",
+        "Christmas",
+        "lightsaber",
+        "arches",
+        "spinners",
+        "wreath",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:15:24Z",
+      "sizeBytes": 60488,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/starwars-carol/starwars-carol.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/starwars-carol/starwars-carol-mapping-guide.md",
+      "images": [
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/starwars-carol/starwars-carol-1.png",
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/starwars-carol/starwars-carol-2.png"
+      ]
+    },
+    {
       "id": "snc-12days",
       "title": "The 12 Days of Christmas - Straight No Chaser",
       "song": "The 12 Days of Christmas",
