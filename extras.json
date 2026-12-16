@@ -1,0 +1,193 @@
+{
+  "storeSequences": [
+    {
+      "title": "All I Want For Christmas",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "All Of Me",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Army Cadence",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Brans Pizza Palace",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Can't Help Falling In Love",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Chicken Dance",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Chicken Wing",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Everybody Dance Now",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Five Nights at Freddy's",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Joes Barbeque and Foot Massage",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Justin Bieber Tik Tok",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Linkin Park Mashup",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "M To The B",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Nickelback",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "O Holy Night (Snippet)",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "One Direction",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Squid Game Tik Tok",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Who Let The Dogs Out",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    },
+    {
+      "title": "Your Love",
+      "store": "Justin The Light Guy",
+      "url": "https://justinthelightguy.com/"
+    }
+  ],
+  "music": {
+    "buble-christmas": {
+      "url": "https://music.amazon.com/albums/B005UA0FLE",
+      "note": "track: Christmas (Baby Please Come Home)"
+    },
+    "fkc-drummerboy": {
+      "url": "https://music.amazon.com/tracks/B09GG37KJ6",
+      "note": "the studio version, not the live one; the sequence is timed to 4:59.5"
+    },
+    "fkc-doyouhear": {
+      "url": "https://music.amazon.com/tracks/B09GG37KJ6",
+      "note": "this page opens the album \"A Drummer Boy Christmas +\"; pick Do You Hear What I Hear"
+    },
+    "gotta-getup": {
+      "url": "https://www.amazon.com/You-Gotta-Get-Christmas-Song/dp/B001BJK8OW",
+      "note": "trim the silence at the end to 2:29.6"
+    },
+    "grinch-meanone": {
+      "url": "https://music.amazon.com/tracks/B001NB33GI",
+      "note": ""
+    },
+    "logic-1800": {
+      "url": "https://music.amazon.com/tracks/B073TCD1YZ",
+      "note": ""
+    },
+    "nkc-christmassong": {
+      "url": "https://music.amazon.com/tracks/B07HBRNFLD",
+      "note": "editions differ: the sequence is timed to one with Nat's spoken greeting at the end, 3:13.8 after trimming silence"
+    },
+    "ptx-marydidyouknow": {
+      "url": "https://music.amazon.com/tracks/B00NJT3GKK",
+      "note": "trim it to 3:20.5"
+    },
+    "snc-12days": {
+      "url": "https://www.amazon.com/The-12-Days-Of-Christmas/dp/B073S9Q1L9",
+      "note": "the 2:58 studio version, not the longer live one"
+    },
+    "warren-ordinary": {
+      "url": "https://music.amazon.com/tracks/B0DVKTPCX3",
+      "note": ""
+    },
+    "west-gobble": {
+      "url": "https://www.amazon.com/Gobble-Matthew-West/dp/B08MVB6H85",
+      "note": "the original 2:39 version, not the 2:44 one"
+    },
+    "starwars-carol": {
+      "url": "https://www.amazon.com/Star-Wars-Collection-Samuel-Kim/dp/B08QZD256J",
+      "note": "closest match: a 5:42 \"Imperial March x Carol of The Bells\". The sequence is timed to a 3:34.6 version, which may be a different recording"
+    },
+    "bo-internet": {
+      "url": "https://music.amazon.com/tracks/B09BK3PD4P",
+      "note": "Amazon lists this recording at 4:36; the sequence is timed to 4:40.6, so check the start and the end line up."
+    },
+    "duck-song": {
+      "url": "https://music.amazon.com/tracks/B00508XFYU",
+      "note": ""
+    },
+    "erb-vaderhitler": {
+      "url": "https://music.amazon.com/tracks/B006O62XQI",
+      "note": "Amazon lists this recording at 1:35; the sequence is timed to a 1:40.2 recording, so check the start and the end line up."
+    },
+    "hellyeah-brother": {
+      "url": "https://music.amazon.com/albums/B0GFB1ZM8C",
+      "note": "this is the full 3:09 song; the sequence uses the original 17.5-second clip: https://www.youtube.com/watch?v=9nf3uu-kppw"
+    },
+    "hg-survive": {
+      "url": "https://music.amazon.com/albums/B0HKP4YWW8",
+      "note": "track: Survive (Arena Mix | KARYYN Rework)"
+    },
+    "li-finestgirl": {
+      "url": "https://music.amazon.com/tracks/B01G98MPB8",
+      "note": "Amazon lists this recording at 2:31; the sequence is timed to the 2:43.7 uncensored version, so check the start and the end line up."
+    },
+    "li-jacksparrow": {
+      "url": "https://www.amazon.com/Sparrow-feat-Michael-Bolton-Explicit/dp/B004YRCAL2",
+      "note": "Amazon lists this recording at 3:08; the sequence is timed to a 3:16.8 recording, so check the start and the end line up."
+    },
+    "rammstein-dt": {
+      "url": "https://music.amazon.com/albums/B09TL4TST4",
+      "note": "track 9, Dicke Titten"
+    },
+    "sofi-purplehat": {
+      "url": "https://www.amazon.com/Purple-Hat/dp/B07WHZVB7R",
+      "note": "the original 2:58 version, not a remix"
+    },
+    "webby-leftlane": {
+      "url": "https://music.amazon.com/albums/B0BK4HXD78",
+      "note": "track: Left Lane. Amazon lists this recording at 2:59; the sequence is timed to 2:55.2, so check the start and the end line up."
+    },
+    "rachel-rainbow": {
+      "url": "https://www.amazon.com/Childrens-Song-Ms-Rachel/dp/B0HG1KLT2V",
+      "note": "track: I Love a Rainbow Song. Amazon lists this recording at 1:40; the sequence is timed to 1:36, so check the start and the end line up."
+    }
+  }
+}
