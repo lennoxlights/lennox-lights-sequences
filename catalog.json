@@ -103,6 +103,30 @@
       ]
     },
     {
+      "id": "gotta-getup",
+      "title": "You Gotta Get Up - Rich Mullins",
+      "song": "You Gotta Get Up",
+      "artist": "Rich Mullins",
+      "description": "The house wakes up. A kid is bursting to wake Mom and Dad on Christmas morning: the house starts asleep in dark blue with one window awake, and every wake-up call makes the whole yard jump three times brighter and lights another window, while a sun rises on the wreath - until the last call has every light up.",
+      "tags": [
+        "You Gotta Get Up",
+        "Rich Mullins",
+        "Christmas morning",
+        "kids",
+        "wake up",
+        "sunrise",
+        "windows",
+        "singing face",
+        "wreath",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:14:57Z",
+      "sizeBytes": 128553,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/gotta-getup/gotta-getup.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/gotta-getup/gotta-getup-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "grinch-meanone",
       "title": "You're a Mean One, Mr. Grinch - Jim Carrey",
       "song": "You're a Mean One, Mr. Grinch",
