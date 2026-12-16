@@ -139,6 +139,28 @@
       "images": []
     },
     {
+      "id": "erb-vaderhitler",
+      "title": "Darth Vader vs Hitler - Epic Rap Battles of History",
+      "song": "Darth Vader vs Hitler",
+      "artist": "Epic Rap Battles of History",
+      "description": "A split-house rap battle: Sith red on the left, steel grey on the right, light sabers on the snare, and the whole yard voting at the end. Get the song on Amazon Music: https://music.amazon.com/tracks/B006O62XQI",
+      "tags": [
+        "Epic Rap Battles",
+        "ERB",
+        "Darth Vader",
+        "Star Wars",
+        "comedy",
+        "rap",
+        "split house",
+        "singing faces"
+      ],
+      "updated": "2026-12-16T22:48:36Z",
+      "sizeBytes": 86072,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/erb-vaderhitler/erb-vaderhitler.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/erb-vaderhitler/erb-vaderhitler-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "fkc-doyouhear",
       "title": "Do You Hear What I Hear - for KING + COUNTRY",
       "song": "Do You Hear What I Hear",
