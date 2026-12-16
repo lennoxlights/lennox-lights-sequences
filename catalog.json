@@ -1,6 +1,33 @@
 {
   "sequences": [
     {
+      "id": "logic-1800",
+      "title": "1-800-273-8255 - Logic",
+      "song": "1-800-273-8255",
+      "artist": "Logic ft. Alessia Cara & Khalid",
+      "description": "For anyone who finds the holidays hard. The yard starts cold, dark and alone, a teal-and-purple wave answers, and it ends with the whole house glowing warm around a beating heart - with CALL OR TEXT 988 on the matrix from the first second to the last.",
+      "tags": [
+        "1-800-273-8255",
+        "Logic",
+        "suicide prevention",
+        "988",
+        "mental health",
+        "Christmas",
+        "heart",
+        "singing faces",
+        "matrix",
+        "arches"
+      ],
+      "updated": "2026-12-16T22:15:02Z",
+      "sizeBytes": 213070,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/logic-1800/logic-1800.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/logic-1800/logic-1800-mapping-guide.md",
+      "images": [
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/logic-1800/logic-1800-1.png",
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/logic-1800/logic-1800-2.png"
+      ]
+    },
+    {
       "id": "buble-christmas",
       "title": "Christmas (Baby Please Come Home) - Michael Buble",
       "song": "Christmas (Baby Please Come Home)",
