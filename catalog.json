@@ -229,6 +229,26 @@
       "images": []
     },
     {
+      "id": "skit-guacamole",
+      "title": "Do You Like Guacamole - Step Brothers (Skit)",
+      "song": "Do You Like Guacamole",
+      "artist": "Step Brothers",
+      "description": "Two talking faces act out the scene from the movie. Lip-sync tracks for both characters.",
+      "tags": [
+        "Step Brothers",
+        "skit",
+        "comedy",
+        "talking faces",
+        "lip sync",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:50:24Z",
+      "sizeBytes": 5427,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-guacamole/skit-guacamole.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-guacamole/skit-guacamole-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "li-finestgirl",
       "title": "Finest Girl (Bin Laden Song) - The Lonely Island",
       "song": "Finest Girl (Bin Laden Song)",
