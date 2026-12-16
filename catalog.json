@@ -390,6 +390,27 @@
       "images": []
     },
     {
+      "id": "duck-song",
+      "title": "The Duck Song - Bryant Oden",
+      "song": "The Duck Song",
+      "artist": "Bryant Oden",
+      "description": "A cartoon for kids: the house is a lemonade stand, the duck waddles through the yard one prop at a time, and four singing faces play the parts. Get the song on Amazon Music: https://music.amazon.com/tracks/B00508XFYU",
+      "tags": [
+        "Duck Song",
+        "kids",
+        "funny",
+        "cartoon",
+        "singing faces",
+        "matrix",
+        "lemonade"
+      ],
+      "updated": "2026-12-16T22:48:31Z",
+      "sizeBytes": 352528,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/duck-song/duck-song.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/duck-song/duck-song-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "bo-internet",
       "title": "Welcome to the Internet - Bo Burnham",
       "song": "Welcome to the Internet",
