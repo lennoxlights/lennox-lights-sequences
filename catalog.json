@@ -254,6 +254,29 @@
       "images": []
     },
     {
+      "id": "hellyeah-brother",
+      "title": "Hell Yeah Brother - Jeris Johnson",
+      "song": "Hell Yeah Brother",
+      "artist": "Jeris Johnson",
+      "description": "A 17-second meme song: three shouting voices with their own looks (hellfire, lightning, fireworks) and one huge last hit. Get the song on Amazon Music: https://music.amazon.com/albums/B0GFB1ZM8C",
+      "tags": [
+        "Hell Yeah Brother",
+        "meme",
+        "short",
+        "funny",
+        "shaders",
+        "fire",
+        "lightning",
+        "fireworks",
+        "singing faces"
+      ],
+      "updated": "2026-12-16T22:49:11Z",
+      "sizeBytes": 63787,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/hellyeah-brother/hellyeah-brother.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/hellyeah-brother/hellyeah-brother-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "rachel-rainbow",
       "title": "I Love a Rainbow - Ms. Rachel",
       "song": "I Love a Rainbow",
