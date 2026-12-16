@@ -548,6 +548,29 @@
       "images": []
     },
     {
+      "id": "sofi-purplehat",
+      "title": "Purple Hat - SOFI TUKKER",
+      "song": "Purple Hat",
+      "artist": "SOFI TUKKER",
+      "description": "The house is the club: purple everywhere, a cheetah print laid over the whole house, a crowd-surfing light and two big drops. Get the song on Amazon Music: https://www.amazon.com/Purple-Hat/dp/B07WHZVB7R",
+      "tags": [
+        "SOFI TUKKER",
+        "Purple Hat",
+        "dance",
+        "club",
+        "purple",
+        "cheetah",
+        "party",
+        "singing faces",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:50:45Z",
+      "sizeBytes": 577161,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/sofi-purplehat/sofi-purplehat.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/sofi-purplehat/sofi-purplehat-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "remix01",
       "title": "Remix01 - Neon Dance Party",
       "song": "Remix01 (Neon Dance Party)",
