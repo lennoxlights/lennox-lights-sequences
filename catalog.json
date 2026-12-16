@@ -157,6 +157,34 @@
       ]
     },
     {
+      "id": "snc-12days",
+      "title": "The 12 Days of Christmas - Straight No Chaser",
+      "song": "The 12 Days of Christmas",
+      "artist": "Straight No Chaser",
+      "description": "The carol that keeps going wrong. The wreath shows the number being sung, every time, and every gift has its own prop: the whole yard turns gold for the five rings, eight arches for the eight maids, four snowflakes for the four birds. Other carols barge in and change the whole yard, the singers argue in the dark, and it all ends in a full-yard party over \"Africa\".",
+      "tags": [
+        "12 Days of Christmas",
+        "Straight No Chaser",
+        "a cappella",
+        "Christmas",
+        "funny",
+        "Africa",
+        "numbers",
+        "wreath",
+        "singing faces",
+        "matrix",
+        "arches"
+      ],
+      "updated": "2026-12-16T22:15:18Z",
+      "sizeBytes": 230989,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/snc-12days/snc-12days.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/snc-12days/snc-12days-mapping-guide.md",
+      "images": [
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/snc-12days/snc-12days-1.png",
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/snc-12days/snc-12days-2.png"
+      ]
+    },
+    {
       "id": "nkc-christmassong",
       "title": "The Christmas Song - Nat King Cole",
       "song": "The Christmas Song (Merry Christmas To You)",
