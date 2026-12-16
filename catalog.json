@@ -251,6 +251,26 @@
       "images": []
     },
     {
+      "id": "skit-cheese",
+      "title": "Fold In the Cheese - Schitt's Creek (Skit)",
+      "song": "Fold In the Cheese",
+      "artist": "Schitt's Creek",
+      "description": "Two talking faces act out the famous cooking scene. Lip-sync tracks for both characters.",
+      "tags": [
+        "Schitt's Creek",
+        "skit",
+        "comedy",
+        "talking faces",
+        "lip sync",
+        "matrix"
+      ],
+      "updated": "2026-12-16T22:50:18Z",
+      "sizeBytes": 7828,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-cheese/skit-cheese.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/skit-cheese/skit-cheese-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "getlow-xmas",
       "title": "Get Low - Christmas Edition",
       "song": "Get Low (Christmas Edition)",
