@@ -1,0 +1,33 @@
+{
+  "sequences": [
+    {
+      "id": "grinch-meanone",
+      "title": "You're a Mean One, Mr. Grinch - Jim Carrey",
+      "song": "You're a Mean One, Mr. Grinch",
+      "artist": "Jim Carrey",
+      "description": "A cartoon for the kids: the Grinch steals the lights. A happy red, white and gold house gets stolen one prop at a time - every insult he sings turns another prop Grinch green - while his grin wiggles its eyebrows on the wreath, a cartoon of each insult pops up on the matrix, and three little Whos gasp at the punchlines. The Grinch wins.",
+      "tags": [
+        "Grinch",
+        "Mean One",
+        "Jim Carrey",
+        "Christmas",
+        "kids",
+        "funny",
+        "cartoon",
+        "green",
+        "wreath",
+        "singing faces",
+        "matrix",
+        "arches"
+      ],
+      "updated": "2026-12-16T21:59:07Z",
+      "sizeBytes": 273401,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/grinch-meanone/grinch-meanone.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/grinch-meanone/grinch-meanone-mapping-guide.md",
+      "images": [
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/grinch-meanone/grinch-meanone-1.png",
+        "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/grinch-meanone/grinch-meanone-2.png"
+      ]
+    }
+  ]
+}
