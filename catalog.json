@@ -70,6 +70,27 @@
       "images": []
     },
     {
+      "id": "calm-thanksgiving",
+      "title": "Calm - Thanksgiving",
+      "song": "Calm - Thanksgiving",
+      "artist": "No music (silent loop)",
+      "description": "A calm harvest yard in orange, red and gold with candy-corn canes and a Happy Thanksgiving matrix picture.",
+      "tags": [
+        "calm",
+        "ambient",
+        "background",
+        "Thanksgiving",
+        "fall",
+        "harvest",
+        "loop"
+      ],
+      "updated": "2026-12-16T22:48:26Z",
+      "sizeBytes": 46738,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/calm-thanksgiving/calm-thanksgiving.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/calm-thanksgiving/calm-thanksgiving-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "buble-christmas",
       "title": "Christmas (Baby Please Come Home) - Michael Buble",
       "song": "Christmas (Baby Please Come Home)",
