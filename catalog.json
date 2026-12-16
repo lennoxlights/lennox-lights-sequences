@@ -103,6 +103,30 @@
       "images": []
     },
     {
+      "id": "west-gobble",
+      "title": "Gobble Gobble - Matthew West",
+      "song": "Gobble Gobble",
+      "artist": "Matthew West",
+      "description": "Christmas gets interrupted. The yard opens looking like Christmas - too early - until a turkey barges in at the first chorus and the whole yard flips to orange, red and gold for a Thanksgiving party. On every gobble the turkey's tail feathers flap on the wreath and the arches pop, one side then the other.",
+      "tags": [
+        "Gobble Gobble",
+        "Matthew West",
+        "Thanksgiving",
+        "turkey",
+        "funny",
+        "autumn",
+        "wreath",
+        "singing face",
+        "matrix",
+        "arches"
+      ],
+      "updated": "2026-12-16T22:15:34Z",
+      "sizeBytes": 84018,
+      "downloadUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/west-gobble/west-gobble.xsqz",
+      "mappingGuideUrl": "https://github.com/lennoxlights/lennox-lights-sequences/releases/download/west-gobble/west-gobble-mapping-guide.md",
+      "images": []
+    },
+    {
       "id": "fkc-drummerboy",
       "title": "Little Drummer Boy - for KING + COUNTRY",
       "song": "Little Drummer Boy",
